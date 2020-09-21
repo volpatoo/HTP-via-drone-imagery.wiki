@@ -8,15 +8,13 @@ A short philosophical preamble
 
 
 
-Rather than turn this into a standard R package (e.g., something that contains functions and defines objects), I've opted for it to be as simple as possible. The workflow involves editing a control file and then executing R, rather than loading the package and then requiring the user to iteratively enter functions. This, I hope, will allow more folks to use it with less scripting overhead.
+Rather than turn this into a standard R package (e.g., something that contains functions and defines objects), We've opted for it to be as simple as possible. The workflow involves editing a control file and then executing R, rather than loading the package and then requiring the user to iteratively enter functions. This method aims to use with less scripting overhead.
 
 
 
 ***
 
-All code was developed and tested with R version 3.6.x, which are the last stable releases of R prior to version 4.0. I have not had access to a Windows machine and so none of the code has been tested on that system. In principal, everything should work as long as the instructions below are followed!
-
-
+All code was developed and tested with R version 3.6.x and 4.0.x
 
 ### Mac
 If you're starting from zero you'll need Xcode and command line developer tools for Xcode. You can get Xcode from the App Store or you can find both [Xcode and command line tools here](https://developer.apple.com/download/more/). 

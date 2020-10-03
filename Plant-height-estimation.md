@@ -1,10 +1,10 @@
-<p align="center">
-####Plant height estimation pipeline in R - CIMMYT 2020####
+# <p align="center">
+# ####Plant height estimation pipeline in R - CIMMYT 2020####
 
-####Reference Volpato et al., 2020 in Frontiers: High throughput field phenotyping for plant height using UAV-based RGB imagery in wheat breeding lines: feasibility and validation
+# ####Reference Volpato et al., 2020 in Frontiers: High throughput field phenotyping for plant height using UAV-based RGB imagery in wheat breeding lines: feasibility and validation
 
-####R script to execute the plant height function####
-</p>
+# ####R script to execute the plant height function####
+# </p>
 
 
 ## Preparing your dataset
@@ -18,7 +18,7 @@
 #### raster, rgdal, car, Hmisc, fBasics
 
 <p align="center">
-> Calculate height from DSM and DTM ---- Buffured shapefile
+> **Calculate height from DSM and DTM** ---- Buffured shapefile
 
 > Get the DSM filenames from all dates of one platform from the WD to the process
 

@@ -18,8 +18,8 @@
 #### raster, rgdal, car, Hmisc, fBasics
 
 <p align="center">
-Calculate height from DSM and DTM ---- Buffured shapefile
-Get the DSM filenames from all dates of one platform from the WD to the process.
-Digital surface model generated from Pix4D throughout of the growth stage of vegetation 
-The name structure used must be like this: cameramodel_site_date_dsm.tif
+> Calculate height from DSM and DTM ---- Buffured shapefile
+> Get the DSM filenames from all dates of one platform from the WD to the process.
+> Digital surface model generated from Pix4D throughout of the growth stage of vegetation 
+> The name structure used must be like this: cameramodel_site_date_dsm.tif
 </p>

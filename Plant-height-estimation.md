@@ -44,4 +44,4 @@ Calculate height from DSM and DTM ---- Buffured shapefile
 
 ### The end
 
-> Save list of plant height to disk asn CSV text file
+> Save list of plant height to disk as .CSV text file for each CSM (columns) and plots (lines)

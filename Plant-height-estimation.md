@@ -9,5 +9,5 @@
 #### raster, rgdal, car, Hmisc, fBasics
 
 <p align="center">
-A short philosophical preamble
+Starting running the code
 </p>
